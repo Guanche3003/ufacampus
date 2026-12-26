@@ -1,0 +1,100 @@
+.calculatrice-card {
+  max-width: 28rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #dde4f0;
+  border-radius: 1.5rem;
+  box-shadow: 0 18px 45px rgba(13, 27, 62, .12);
+}
+.calculatrice-affichage {
+  min-height: 7.5rem;
+  margin-bottom: 1.25rem;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: .35rem;
+  overflow: hidden;
+  background: #f4f7fc;
+  border: 1px solid #e4eaf5;
+  border-radius: 1rem;
+}
+.calculatrice-expression {
+  min-height: 1.5rem;
+  max-width: 100%;
+  overflow-x: auto;
+  color: #5a6785;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+.calculatrice-resultat {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  color: #0d1b3e;
+  font-family: Poppins, Inter, system-ui, sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.calculatrice-clavier {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .75rem;
+}
+.calculatrice-touche {
+  min-width: 0;
+  min-height: 3.5rem;
+  padding: .75rem;
+  border: 1px solid #dde4f0;
+  border-radius: .85rem;
+  background: #fff;
+  color: #0d1b3e;
+  font: inherit;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, transform .15s ease;
+}
+.calculatrice-touche:hover {
+  background: #f4f7fc;
+  border-color: #1a5fd4;
+}
+.calculatrice-touche:active {
+  transform: translateY(1px);
+}
+.calculatrice-touche:focus-visible {
+  outline: 3px solid rgba(26, 95, 212, .35);
+  outline-offset: 2px;
+}
+.calculatrice-touche--action {
+  background: #f4f7fc;
+  color: #0d1b3e;
+}
+.calculatrice-touche--operation {
+  background: #eff6ff;
+  border-color: #cfe0fb;
+  color: #1a5fd4;
+}
+.calculatrice-touche--zero {
+  grid-column: span 2;
+}
+@media (max-width: 420px) {
+  .calculatrice-card {
+    padding: 1rem;
+    border-radius: 1.25rem;
+  }
+  .calculatrice-clavier {
+    gap: .5rem;
+  }
+  .calculatrice-touche {
+    min-height: 3.25rem;
+    padding: .5rem;
+  }
+  .calculatrice-resultat {
+    font-size: 1.9rem;
+  }
+}
