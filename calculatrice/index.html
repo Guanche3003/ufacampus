@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr" class="_7hBJfa_variable sJj_lq_variable QuJfVa_variable C3zbla_variable hSMTKW_variable KD_7Rq_variable" style="--color-navy:13 27 62;--color-navy-800:26 58 122;--color-brand:26 95 212;--color-brand-light:77 159 255;--color-brand-dark:20 80 184;--color-brand-soft:239 246 255;--font-display:var(--font-poppins)">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Calculatrice en ligne — UFA Campus</title>
+  <meta name="description" content="Utilisez la calculatrice en ligne UFA Campus pour additionner, soustraire, multiplier et diviser."/>
+  <meta name="theme-color" content="#0D1B3E"/>
+  <link rel="manifest" href="/manifest.webmanifest"/>
+  <link rel="icon" href="/icon-cap.png?v=2" type="image/png"/>
+  <link rel="stylesheet" href="/assets/static/chunks/1b8e-p4tudj0e.css"/>
+  <link rel="stylesheet" href="/site-fixes.css?v=8"/>
+  <link rel="stylesheet" href="/calculatrice/calculatrice.css"/>
+  <script src="/calculatrice/calculatrice.js" defer></script>
+</head>
+<body class="font-sans">
+  <a href="#contenu" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg">Aller au contenu</a>
+  <header class="border-b border-line bg-white">
+    <div class="container-page flex h-16 items-center justify-between gap-4 lg:h-20">
+      <a class="flex shrink-0 items-center" aria-label="UFA Campus — Accueil" href="/">
+        <img alt="UFA Campus" width="640" height="640" class="h-12 w-auto max-w-full object-contain lg:h-16" src="/assets/logo-ufa-campus.png"/>
+      </a>
+      <nav class="flex items-center gap-1 text-sm" aria-label="Navigation principale">
+        <a class="rounded-md px-3 py-2 text-muted transition-colors hover:text-brand" href="/formations/">Formations</a>
+        <a class="rounded-md px-3 py-2 text-muted transition-colors hover:text-brand" href="/simulateur-financement/">Financement</a>
+        <a class="rounded-md px-3 py-2 text-muted transition-colors hover:text-brand" href="/contact/">Contact</a>
+        <a class="rounded-md bg-brand-soft px-3 py-2 font-semibold text-brand" href="/calculatrice/" aria-current="page">Calculatrice</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="page-header bg-gradient-to-br from-navy to-navy-800 py-12 text-center">
+      <div class="container-page">
+        <h1 class="font-display text-2xl font-extrabold text-white sm:text-4xl">Calculatrice en ligne</h1>
+        <p class="mx-auto mt-2 max-w-2xl text-white/70">Additionnez, soustrayez, multipliez et divisez directement depuis votre navigateur.</p>
+      </div>
+    </section>
+    <section class="container-page py-12">
+      <div class="calculatrice-card" id="calculatrice">
+        <div class="calculatrice-affichage">
+          <div id="calculatrice-expression" class="calculatrice-expression" aria-hidden="true"></div>
+          <output id="calculatrice-resultat" class="calculatrice-resultat" aria-live="polite" aria-label="Résultat">0</output>
+        </div>
+        <div class="calculatrice-clavier" aria-label="Clavier de la calculatrice">
+          <button type="button" class="calculatrice-touche calculatrice-touche--action" data-action="clear" aria-label="Tout effacer">AC</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--action" data-action="delete" aria-label="Supprimer le dernier chiffre">⌫</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--action" data-action="percent" aria-label="Pourcentage">%</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--operation" data-action="operator" data-value="/" aria-label="Diviser">÷</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="7">7</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="8">8</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="9">9</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--operation" data-action="operator" data-value="*" aria-label="Multiplier">×</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="4">4</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="5">5</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="6">6</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--operation" data-action="operator" data-value="-" aria-label="Soustraire">−</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="1">1</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="2">2</button>
+          <button type="button" class="calculatrice-touche" data-action="digit" data-value="3">3</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--operation" data-action="operator" data-value="+" aria-label="Additionner">+</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--zero" data-action="digit" data-value="0">0</button>
+          <button type="button" class="calculatrice-touche" data-action="decimal" aria-label="Virgule décimale">,</button>
+          <button type="button" class="calculatrice-touche calculatrice-touche--operation" data-action="equals" aria-label="Calculer le résultat">=</button>
+        </div>
+        <p class="mt-5 text-center text-[13px] text-muted">Au clavier : chiffres, <strong>+ − * /</strong>, <strong>Entrée</strong> ou <strong>=</strong> pour calculer, <strong>Échap</strong> pour effacer.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-navy text-white/70">
+    <div class="container-page flex flex-col gap-4 py-8 sm:flex-row sm:items-center sm:justify-between">
+      <a href="/" aria-label="UFA Campus — Accueil"><img alt="UFA Campus" width="640" height="640" class="h-10 w-auto" src="/assets/logo-ufa-campus.png"/></a>
+      <p class="text-xs">UFA Campus · <a class="hover:text-white" href="/mentions-legales/">Mentions légales</a> · <a class="hover:text-white" href="/contact/">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
